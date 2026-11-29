@@ -14,11 +14,11 @@ x install lazyenv
 
 ## Code insight
 
-Total: **21,651** lines of code across **206** files in the top 5 languages.
+Total: **21,787** lines of code across **206** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 21,487 | 480 | 3,832 | 183 |
+| Go | 21,623 | 480 | 3,851 | 183 |
 | Yaml | 85 | 0 | 10 | 2 |
 | Toml | 47 | 47 | 9 | 8 |
 | Css | 32 | 6 | 9 | 1 |
@@ -33,7 +33,7 @@ Total: **21,651** lines of code across **206** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.0.0` (2026-11-25)
-- **Last commit**: 2026-11-25
+- **Last commit**: 2026-11-28
 - **Assets in release**: 9
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **21,651** lines of code across **206** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 31 · **Open PRs**: 0 · **Closed issues**: 73 · **Open issues**: 4 · **Commits**: 789
+- **Releases**: 18 · **Merged PRs**: 31 · **Open PRs**: 0 · **Closed issues**: 75 · **Open issues**: 2 · **Commits**: 792
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 1 | 0 | 0 | 41 | 3 | 157 |
-| last60d | 2026-09-29 | 2 | 3 | 0 | 69 | 4 | 466 |
-| 90d | 2026-08-30 | 2 | 3 | 0 | 69 | 4 | 469 |
-| last180d | 2026-06-01 | 4 | 11 | 0 | 69 | 4 | 498 |
-| 360d | 2025-12-03 | 18 | 31 | 0 | 73 | 4 | 779 |
-| last720d | 2024-12-08 | 18 | 31 | 0 | 73 | 4 | 789 |
+| 30d | 2026-10-30 | 1 | 0 | 0 | 43 | 1 | 126 |
+| last60d | 2026-09-30 | 2 | 3 | 0 | 71 | 2 | 469 |
+| 90d | 2026-08-31 | 2 | 3 | 0 | 71 | 2 | 472 |
+| last180d | 2026-06-02 | 4 | 11 | 0 | 71 | 2 | 491 |
+| 360d | 2025-12-04 | 18 | 31 | 0 | 75 | 2 | 782 |
+| last720d | 2024-12-09 | 18 | 31 | 0 | 75 | 2 | 792 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for lazyenv lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:14:13Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:58:38Z._
