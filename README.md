@@ -42,18 +42,18 @@ Total: **21,787** lines of code across **206** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 31 · **Open PRs**: 0 · **Closed issues**: 75 · **Open issues**: 2 · **Commits**: 792
+- **Releases**: 18 · **Merged PRs**: 31 · **Open PRs**: 3 · **Closed issues**: 75 · **Open issues**: 2 · **Commits**: 792
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 1 | 0 | 0 | 43 | 1 | 126 |
-| last60d | 2026-09-30 | 2 | 3 | 0 | 71 | 2 | 469 |
-| 90d | 2026-08-31 | 2 | 3 | 0 | 71 | 2 | 472 |
-| last180d | 2026-06-02 | 4 | 11 | 0 | 71 | 2 | 491 |
-| 360d | 2025-12-04 | 18 | 31 | 0 | 75 | 2 | 782 |
-| last720d | 2024-12-09 | 18 | 31 | 0 | 75 | 2 | 792 |
+| 30d | 2026-10-31 | 1 | 0 | 3 | 43 | 1 | 126 |
+| last60d | 2026-10-01 | 2 | 3 | 3 | 71 | 2 | 469 |
+| 90d | 2026-09-01 | 2 | 3 | 3 | 71 | 2 | 472 |
+| last180d | 2026-06-03 | 4 | 11 | 3 | 71 | 2 | 491 |
+| 360d | 2025-12-05 | 18 | 31 | 3 | 75 | 2 | 782 |
+| last720d | 2024-12-10 | 18 | 31 | 3 | 75 | 2 | 792 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for lazyenv lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:58:38Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:29:28Z._
