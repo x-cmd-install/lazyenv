@@ -33,7 +33,7 @@ Total: **21,787** lines of code across **206** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.0.0` (2026-11-25)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-12-16
 - **Assets in release**: 9
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **21,787** lines of code across **206** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 31 · **Open PRs**: 4 · **Closed issues**: 75 · **Open issues**: 2 · **Commits**: 792
+- **Releases**: 18 · **Merged PRs**: 31 · **Open PRs**: 0 · **Closed issues**: 75 · **Open issues**: 2 · **Commits**: 797
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 1 | 0 | 4 | 41 | 1 | 126 |
-| last60d | 2026-10-17 | 1 | 1 | 4 | 46 | 2 | 231 |
-| 90d | 2026-09-17 | 2 | 3 | 4 | 71 | 2 | 472 |
-| last180d | 2026-06-19 | 2 | 10 | 4 | 71 | 2 | 486 |
-| 360d | 2025-12-21 | 18 | 31 | 4 | 75 | 2 | 782 |
-| last720d | 2024-12-26 | 18 | 31 | 4 | 75 | 2 | 792 |
+| 30d | 2026-11-17 | 1 | 0 | 0 | 41 | 1 | 131 |
+| last60d | 2026-10-18 | 1 | 1 | 0 | 45 | 2 | 236 |
+| 90d | 2026-09-18 | 2 | 3 | 0 | 71 | 2 | 477 |
+| last180d | 2026-06-20 | 2 | 10 | 0 | 71 | 2 | 491 |
+| 360d | 2025-12-22 | 18 | 31 | 0 | 75 | 2 | 787 |
+| last720d | 2024-12-27 | 18 | 31 | 0 | 75 | 2 | 797 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for lazyenv lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:10:09Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T07:55:56Z._
