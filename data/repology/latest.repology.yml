@@ -10,3 +10,15 @@
     - lazynop@aur
   licenses:
     - MIT
+- repo: vaur
+  srcname: lazyenv-bin
+  binname: lazyenv-bin
+  visiblename: lazyenv-bin
+  version: 1.0.0
+  origversion: 1.0.0-1
+  status: unique
+  summary: TUI for managing .env files
+  maintainers:
+    - lazynop@aur
+  licenses:
+    - MIT
