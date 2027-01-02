@@ -48,12 +48,12 @@ Total: **21,787** lines of code across **206** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 0 | 4 | 0 | 0 | 5 |
-| last60d | 2026-11-02 | 1 | 0 | 4 | 41 | 1 | 131 |
-| 90d | 2026-10-03 | 2 | 3 | 4 | 71 | 2 | 474 |
-| last180d | 2026-07-05 | 2 | 6 | 4 | 71 | 2 | 491 |
-| 360d | 2026-01-06 | 18 | 31 | 4 | 75 | 2 | 787 |
-| last720d | 2025-01-11 | 18 | 31 | 4 | 75 | 2 | 797 |
+| 30d | 2026-12-03 | 0 | 0 | 4 | 0 | 0 | 5 |
+| last60d | 2026-11-03 | 1 | 0 | 4 | 41 | 1 | 131 |
+| 90d | 2026-10-04 | 2 | 3 | 4 | 71 | 2 | 474 |
+| last180d | 2026-07-06 | 2 | 6 | 4 | 71 | 2 | 491 |
+| 360d | 2026-01-07 | 18 | 31 | 4 | 75 | 2 | 787 |
+| last720d | 2025-01-12 | 18 | 31 | 4 | 75 | 2 | 797 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for lazyenv lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:17:54Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:48:50Z._
